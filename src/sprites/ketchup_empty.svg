@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 190">
+  <path d="M16,22 H64 L74,58 Q76,64 76,74 V176 Q76,186 66,186 H14 Q4,186 4,176 V74 Q4,64 6,58 Z" fill="#f783ac" stroke="#2b2118" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="9" y="98" width="62" height="46" rx="6" fill="#fff4e6" stroke="#2b2118" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="40" cy="123" r="11" fill="#ff6b6b" stroke="#2b2118" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M34,112 Q40,104 46,112 Q40,116 34,112 Z" fill="#2f9e44" stroke="#2b2118" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="18" y="4" width="44" height="20" rx="7" fill="#fff4e6" stroke="#2b2118" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M36,4 H44" fill="none" stroke="#2b2118" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M10,158 Q24,150 30,162 Q40,170 52,158" fill="none" stroke="#2b2118" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M76,96 V176 Q76,186 66,186 H34 Q64,178 66,140 Q68,100 62,62 Q72,68 74,80 Z" fill="#000" opacity="0.15"/>
+  <rect x="11" y="66" width="8" height="24" rx="4" fill="#fff" opacity="0.7"/>
+  <rect x="24" y="9" width="10" height="5" rx="2.5" fill="#fff" opacity="0.7"/>
+</svg>

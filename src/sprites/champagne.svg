@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 240">
+  <path d="M30,8 V64 Q30,86 13,104 Q4,114 4,132 V222 Q4,234 16,234 H72 Q84,234 84,222 V132 Q84,114 75,104 Q58,86 58,64 V8 Z" fill="#2f9e44" stroke="#2b2118" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M27,6 H61 V56 L56,64 L50,57 L44,64 L38,57 L32,64 L27,56 Z" fill="#ffd43b" stroke="#2b2118" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M27,22 H61" fill="none" stroke="#2b2118" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="4" y="150" width="80" height="50" fill="#fff4e6" stroke="#2b2118" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="4" y="166" width="80" height="18" fill="#ff6b6b" stroke="#2b2118" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M84,140 V222 Q84,234 72,234 H40 Q72,224 72,172 Q72,128 64,98 Q84,116 84,140 Z" fill="#000" opacity="0.15"/>
+  <rect x="11" y="126" width="8" height="40" rx="4" fill="#fff" opacity="0.7"/>
+  <rect x="33" y="28" width="6" height="22" rx="3" fill="#fff" opacity="0.7"/>
+</svg>

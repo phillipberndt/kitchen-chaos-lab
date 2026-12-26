@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 200">
+  <path d="M15,128 Q4,150 4,186 Q4,194 12,190 L24,180 Z" fill="#ff6b6b" stroke="#2b2118" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M57,128 Q68,150 68,186 Q68,194 60,190 L48,180 Z" fill="#ff6b6b" stroke="#2b2118" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="23" y="166" width="26" height="20" rx="4" fill="#868e96" stroke="#2b2118" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M14,62 Q16,22 36,4 Q56,22 58,62 Z" fill="#ff6b6b" stroke="#2b2118" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="13" y="58" width="46" height="114" rx="6" fill="#fff4e6" stroke="#2b2118" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="13" y="128" width="46" height="16" fill="#ff6b6b" stroke="#2b2118" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="36" cy="92" r="11" fill="#74c0fc" stroke="#2b2118" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="47" y="64" width="9" height="104" rx="4" fill="#000" opacity="0.15"/>
+  <rect x="19" y="66" width="6" height="22" rx="3" fill="#fff" opacity="0.7"/>
+  <rect x="24" y="26" width="5" height="16" rx="2.5" fill="#fff" opacity="0.7"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 68">
+  <rect x="16" y="44" width="44" height="20" rx="9" fill="#ffa94d" stroke="#2b2118" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M74,64 V52 Q74,44 82,44 H118 Q132,44 132,56 Q132,64 124,64 Z" fill="#ffa94d" stroke="#2b2118" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="42" y="3.5" width="20" height="16" rx="5" fill="#fff4e6" stroke="#2b2118" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="64" y="3.5" width="20" height="16" rx="5" fill="#fff4e6" stroke="#2b2118" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="86" y="3.5" width="20" height="16" rx="5" fill="#fff4e6" stroke="#2b2118" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="108" y="3.5" width="20" height="16" rx="5" fill="#fff4e6" stroke="#2b2118" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M10,12 H126 Q136.5,12 136.5,22 Q136.5,46 112,47 H26 Q3.5,46 3.5,26 Q3.5,12 10,12 Z" fill="#f783ac" stroke="#2b2118" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M136.5,22 Q136.5,46 112,47 H40 Q120,40 128,14 Q136.5,16 136.5,22 Z" fill="#000" opacity="0.15"/>
+  <rect x="14" y="18" width="24" height="6" rx="3" fill="#fff" opacity="0.7"/>
+</svg>

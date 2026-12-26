@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Kitchen Chaos Lab</title>
+  <meta name="theme-color" content="#fff4e6">
+  <meta name="description" content="Build silly Rube Goldberg machines out of everyday things.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <!-- Shown until main.ts has set the game up (a few seconds on a slow phone); removed then. -->
+  <div class="loading" aria-label="Loading">
+    <div class="loading-toaster"><img class="loading-bread" src="./src/sprites/bread.svg" alt=""><img src="./src/sprites/toaster.svg" alt=""></div>
+    <p>Kitchen Chaos Lab</p>
+  </div>
+  <div id="ui"></div>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>

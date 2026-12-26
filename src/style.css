@@ -1,0 +1,67 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #fff4e6; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; font-family: system-ui, sans-serif; }
+canvas { display: block; touch-action: none; }
+#ui { position: fixed; inset: 0; pointer-events: none; }
+#ui > * { pointer-events: auto; }
+button { border: none; background: none; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+svg { display: block; width: 100%; height: 100%; }
+
+.bar { position: absolute; left: max(10px, env(safe-area-inset-left)); bottom: max(10px, env(safe-area-inset-bottom)); display: flex; gap: 8px; flex-wrap: wrap; max-width: calc(100vw - 128px); }
+.tool { width: 52px; height: 52px; border-radius: 16px; background: #fff; box-shadow: 0 3px 0 #2b2118, 0 0 0 3px #2b2118 inset; padding: 7px; box-sizing: border-box; }
+.tool:active { transform: translateY(2px); box-shadow: 0 1px 0 #2b2118, 0 0 0 3px #2b2118 inset; }
+.pin-tray { position: relative; touch-action: none; background: #e8a265; }
+.pin-tray img { position: absolute; width: 22px; height: 26px; pointer-events: none; }
+.pin-tray img:nth-child(1) { left: 6px; top: 8px; transform: rotate(-15deg); }
+.pin-tray img:nth-child(2) { left: 16px; top: 16px; }
+.pin-tray img:nth-child(3) { left: 25px; top: 9px; transform: rotate(15deg); }
+/* The hint: a tack hops out of the tray towards the room and slides back. */
+.pin-tray img.hint { animation: hint 1.2s ease-in-out; z-index: 1; }
+@keyframes hint { 0%, 100% { translate: 0 0; rotate: 0deg; } 12% { translate: 0 -8px; rotate: -12deg; } 45%, 60% { translate: 34px -80px; rotate: 18deg; filter: drop-shadow(3px 7px 2px rgba(43, 33, 24, 0.35)); } }
+/* While a tack from the tray is dragged: it is missing from the tray, a dashed line leads to it, and it floats with a shadow (faded where it would pin nothing). */
+body.tack-out .pin-tray img:nth-child(2) { visibility: hidden; }
+.pin-ghost { position: fixed; pointer-events: none; z-index: 10; filter: drop-shadow(4px 9px 2px rgba(43, 33, 24, 0.35)); }
+.pin-ghost.nothing { opacity: 0.45; }
+.pin-line { position: fixed; height: 0; border-top: 3px dashed rgba(43, 33, 24, 0.4); transform-origin: 0 0; pointer-events: none; z-index: 9; }
+
+.play { position: absolute; right: max(14px, env(safe-area-inset-right)); bottom: max(14px, env(safe-area-inset-bottom)); width: 96px; height: 96px; filter: drop-shadow(0 4px 0 #2b2118); }
+.play:active { transform: translateY(4px) scale(0.96); filter: drop-shadow(0 1px 0 #2b2118); }
+.tool.hidden { display: none; }
+
+.photos { position: absolute; top: max(8px, env(safe-area-inset-top)); left: 8px; right: 8px; display: flex; gap: 10px; overflow-x: auto; padding: 4px; }
+.photo { flex: none; width: 64px; height: 72px; background: #fff; padding: 5px 5px 14px; box-sizing: border-box; box-shadow: 0 2px 6px rgba(0,0,0,0.25); transform: rotate(-3deg); }
+.photo:nth-child(even) { transform: rotate(3deg); }
+.photo img { width: 100%; height: 100%; object-fit: cover; display: block; background: #e9ecef; pointer-events: none; -webkit-user-drag: none; }
+.photo.pressing { scale: 0.75; transition: scale 0.7s ease-in; }
+.photo.gone { scale: 0; opacity: 0; transition: scale 0.2s, opacity 0.2s; }
+.photos { touch-action: pan-x; }
+.photo.rewind { padding: 10px 10px 18px; }
+
+.toast { position: fixed; left: 50%; top: 96px; transform: translateX(-50%); background: #fff; border: 3px solid #2b2118; border-radius: 14px; padding: 8px 14px; font-size: 15px; z-index: 20; max-width: 80vw; word-break: break-all; }
+.toast img { height: 40px; vertical-align: middle; margin-right: 6px; }
+body.paused canvas { filter: saturate(0.6); }
+
+/* The object column (column.ts): slots down the left edge, the reroll button under them. */
+.column { position: absolute; left: max(6px, env(safe-area-inset-left)); top: calc(max(8px, env(safe-area-inset-top)) + 90px); display: flex; flex-direction: column; gap: 6px; padding: 4px; border-radius: 16px; background: rgba(255, 255, 255, 0.7); box-shadow: 0 0 0 3px #2b2118 inset; touch-action: none; }
+.column.hidden { display: none; }
+.slot { width: 50px; height: 50px; border-radius: 12px; background: #fff; box-shadow: 0 0 0 2px #2b2118 inset; display: flex; align-items: center; justify-content: center; touch-action: none; }
+.slot.off { display: none; }
+.slot.empty { background: none; box-shadow: 0 0 0 2px rgba(43, 33, 24, 0.35) inset; }
+.slot img { max-width: 42px; max-height: 42px; pointer-events: none; -webkit-user-drag: none; }
+.slot img.pop { animation: pop 0.35s ease-out backwards; }
+@keyframes pop { 0% { scale: 0; rotate: -40deg; } 70% { scale: 1.15; rotate: 6deg; } 100% { scale: 1; rotate: 0deg; } }
+.slot.gulp { animation: gulp 0.3s ease-out; }
+@keyframes gulp { 40% { scale: 0.82; } }
+/* A round button, not a slot: it shuffles new objects into the slots above it. */
+.column .reroll { width: 50px; height: 50px; padding: 1px; border-radius: 50%; filter: drop-shadow(0 3px 0 #2b2118); }
+.column .reroll:active { transform: translateY(2px); filter: drop-shadow(0 1px 0 #2b2118); }
+.reroll.spin svg { animation: spin 0.5s ease-out; }
+@keyframes spin { to { rotate: 360deg; } }
+
+/* The loading screen (index.html): a toast pops out of the toaster again and again. Only transforms
+   animate, which browsers run off the main thread, so it keeps moving while the game sets up. */
+.loading { position: fixed; inset: 0; z-index: 100; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #fff4e6; pointer-events: none; transition: opacity 0.3s; }
+.loading.done { opacity: 0; }
+.loading p { margin: 18px 0 0; font-size: 22px; font-weight: 700; color: #2b2118; }
+.loading-toaster { position: relative; width: 160px; height: 110px; margin-top: 70px; }
+.loading-toaster img { position: absolute; left: 0; bottom: 0; width: 160px; }
+.loading-bread.loading-bread { width: 76px; left: 42px; bottom: 40px; animation: pop 1.4s cubic-bezier(0.3, 0, 0.6, 1) infinite; }
+@keyframes pop { 0%, 30%, 100% { transform: translateY(0) rotate(0deg); } 55% { transform: translateY(-82px) rotate(-14deg); } 80% { transform: translateY(0) rotate(0deg); } }

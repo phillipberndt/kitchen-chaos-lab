@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 80">
+  <path d="M5,12 L13,7 L21,12 L29,7 V73 L21,68 L13,73 L5,68 Z" fill="#fff4e6" stroke="#2b2118" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M155,12 L147,7 L139,12 L131,7 V73 L139,68 L147,73 L155,68 Z" fill="#fff4e6" stroke="#2b2118" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="27" y="7" width="106" height="66" rx="10" fill="#fff4e6" stroke="#2b2118" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="38" y="12" width="14" height="56" rx="6" fill="#ff6b6b" stroke="#2b2118" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="108" y="12" width="14" height="56" rx="6" fill="#ff6b6b" stroke="#2b2118" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M66,50 Q58,46 62,38 Q60,28 70,28 Q75,21 83,25 Q94,24 94,34 Q100,40 95,47 Q95,56 85,55 Q79,60 72,56 Q64,57 66,50 Z" fill="#ffd43b" stroke="#2b2118" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M133,40 V63 Q133,73 123,73 H70 Q122,66 126,40 Z" fill="#000" opacity="0.15"/>
+  <rect x="31" y="13" width="4" height="16" rx="2" fill="#fff" opacity="0.7"/>
+</svg>
